@@ -2,6 +2,8 @@ import sys
 from calculator import operations
 
 def main():
+    print("This is the dev branch")
+    
     if len(sys.argv) != 4:
         print("Usage: python -m calculator.cli <operation> <num1> <num2>")
         sys.exit(1)
