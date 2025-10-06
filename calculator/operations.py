@@ -1,4 +1,5 @@
 def add(a, b):
+    # This comment was added to the main branch
     return a + b
 
 def subtract(a, b):
